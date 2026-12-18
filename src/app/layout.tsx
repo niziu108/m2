@@ -5,7 +5,6 @@ import GlobalMenu from "@/components/GlobalMenu";
 import NavProgress from "@/components/NavProgress";
 import Stopka from "@/components/Stopka";
 import CookieBar from "@/components/CookieBar";
-import PromoHausmar from "@/components/PromoHausmar";
 import StructuredData from "@/components/StructuredData"; // ⬅️ DODANE
 import { SITE_URL } from "@/lib/site";
 import { getPlaceRating } from "@/lib/place";
@@ -219,9 +218,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 
         {/* Pasek cookies (po zgodzie włącza też piksel Facebooka) */}
         <CookieBar />
-
-        {/* Baner reklamowy: Hausmar, ul. Iglasta */}
-        <PromoHausmar />
       </body>
     </html>
   );
